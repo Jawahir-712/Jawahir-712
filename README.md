@@ -39,9 +39,7 @@ As a **GIS Associate** and **OpenDRIVE Map Expert**, I specialize in creating an
 ## 📚 Featured Projects
 
 ### Scale HD Maps for Autonomous Driving Simulation
-**Description:** Contributing to the development of scalable, high-definition maps designed for realistic autonomous driving and ADAS simulation environments.
-- 🔗 [View My Work](https://github.com/John-712)
-- Tech: OpenDRIVE, GIS, 3D Modeling
+**Description:** Contributing to the development of scalable, high-definition maps designed for realistic autonomous driving and ADAS simulation environments
 
 ## 🌟 Open Source Contributions
 
